@@ -25,7 +25,7 @@ export function Calculator() {
     const result = calculateEPFProjection(input);
 
     return (
-        <div className="w-full px-4 h-full lg:h-[calc(100vh-1rem)] py-2 lg:overflow-hidden flex flex-col">
+        <div className="w-full px-4 h-full lg:h-[calc(100vh-1rem)] py-2 lg:overflow-hidden overflow-x-hidden flex flex-col">
             <div className="mb-2 space-y-1 flex-none px-2">
                 <h1 className="text-2xl font-extrabold tracking-tight text-white lg:text-3xl">
                     KWSP <span className="text-emerald-500">Millionaire</span> Simulator

@@ -102,6 +102,12 @@
 }
 
 @layer base {
+
+  html,
+  body {
+    overflow-x: hidden;
+  }
+
   :root {
     /* Premium Dark Mode Defaults (Forced Dark Mode feels for Finance Apps) */
     --background: 222 47% 11%;

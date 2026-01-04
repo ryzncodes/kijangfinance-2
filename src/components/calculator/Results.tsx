@@ -63,7 +63,7 @@ export function Results({ result, targetAmount }: ResultsProps) {
                 </Card>
             </div>
 
-            <Card className="bg-slate-900 border-slate-800 pt-6 flex-1 min-h-0 flex flex-col">
+            <Card className="bg-slate-900 border-slate-800 pt-6 min-h-[400px] lg:min-h-0 lg:flex-1 flex flex-col overflow-hidden">
                 <CardContent className="flex-1 min-h-0 p-0 sm:p-6 sm:pt-0">
                     <Tabs defaultValue="overview" className="w-full h-full flex flex-col">
                         <div className="flex justify-between items-center mb-4 flex-none px-6 sm:px-0">
@@ -89,6 +89,7 @@ export function Results({ result, targetAmount }: ResultsProps) {
                                     <CartesianGrid strokeDasharray="3 3" stroke="#1e293b" vertical={false} />
                                     <Tooltip
                                         contentStyle={{ backgroundColor: '#0f172a', borderColor: '#1e293b', color: '#f8fafc' }}
+                                        allowEscapeViewBox={{ x: false, y: false }}
                                         formatter={(value: any, name: any) => {
                                             if (typeof value !== 'number') return value;
                                             if (name === 'salary') return [formatCurrency(value), 'Monthly Salary'];
@@ -126,6 +127,7 @@ export function Results({ result, targetAmount }: ResultsProps) {
                                     <CartesianGrid strokeDasharray="3 3" stroke="#1e293b" vertical={false} />
                                     <Tooltip
                                         contentStyle={{ backgroundColor: '#0f172a', borderColor: '#1e293b', color: '#f8fafc' }}
+                                        allowEscapeViewBox={{ x: false, y: false }}
                                         formatter={(value: any, name: any) => {
                                             if (typeof value !== 'number') return value;
                                             if (name === 'salary') return [formatCurrency(value), 'Monthly Salary'];
